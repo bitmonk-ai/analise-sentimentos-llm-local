@@ -87,14 +87,14 @@ O conjunto analisado possui 24 avaliações:
 
 ## Instalação
 
-Crie e ative um ambiente virtual:
+Criando e ativando ambiente virtual:
 
 ```powershell
 py -m venv .venv
 .\.venv\Scripts\Activate.ps1
 ```
 
-Instale as dependências:
+dependências:
 
 ```powershell
 pip install -r requirements.txt
@@ -105,19 +105,18 @@ pip install -r requirements.txt
 Antes da execução, confirme que:
 
 - O Ollama está ativo no servidor Debian.
-- A porta `11434` está acessível pela rede local.
 - O modelo `qwen3.5:4b` está instalado.
 - O endereço do servidor está configurado em `analise_parte_um.py`.
 
 Exemplo do endpoint:
 
 ```python
-"http://IP_DO_SERVIDOR:11434/api/generate"
+"http://IP_DO_SERVIDOR:PORT/api/generate"
 ```
 
 ## Execução
 
-Execute os scripts na ordem:
+Execução dos scripts na ordem:
 
 ```powershell
 py analise_parte_um.py
