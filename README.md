@@ -111,7 +111,7 @@ Antes da execução, confirme que:
 Exemplo do endpoint:
 
 ```python
-"http://IP_DO_SERVIDOR:PORT/api/generate"
+"http://IP_DO_SERVIDOR:PORTA/api/generate"
 ```
 
 ## Execução
